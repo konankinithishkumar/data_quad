@@ -1,0 +1,31 @@
+{
+  "mandatory_fields": [
+    "policy_id",
+    "customer_name",
+    "policy_type",
+    "premium_amount",
+    "policy_start_date"
+  ],
+  "optional_fields": [
+    "customer_id",
+    "city"
+  ],
+  "allowed_policy_types": [
+    "Property",
+    "Motor"
+  ],
+  "date_formats": [
+    "%Y-%m-%d",
+    "%d/%m/%Y",
+    "%d-%m-%Y"
+  ],
+  "standard_date_format": "%Y-%m-%d",
+  "premium_rules": {
+    "must_be_numeric": true,
+    "must_be_finite": true,
+    "must_be_greater_than_zero": true,
+    "min_value": 0
+  },
+  "check_duplicate_policy_ids": true,
+  "check_mapping_conflicts": true
+}
