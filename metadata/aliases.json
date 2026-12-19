@@ -1,0 +1,9 @@
+{
+  "policy_id": ["PolicyID", "Policy_Number", "PolicyNo"],
+  "customer_id": ["CustomerID", "Customer_Number", "CustomerNo"],
+  "customer_name": ["CustomerName", "Customer_Name", "InsuredName"],
+  "policy_type": ["PolicyType", "Insurance_Type", "PolicyCategory"],
+  "premium_amount": ["Premium", "Premium_Amount", "AnnualPremium"],
+  "policy_start_date": ["StartDate", "Effective_Date", "CommencementDate"],
+  "city": ["City"]
+}
