@@ -12,7 +12,7 @@ CREATE EXTERNAL TABLE IF NOT EXISTS policyflow.policy_master (
     source_file STRING
 )
 STORED AS PARQUET
-LOCATION 's3://YOUR_BUCKET_NAME/gold/policies/';
+LOCATION 's3://dataquad-policyflow-2026/gold/policies/';
 CREATE EXTERNAL TABLE IF NOT EXISTS policyflow.batch_summary (
     batch_id STRING,
     source_file STRING,
@@ -24,7 +24,7 @@ CREATE EXTERNAL TABLE IF NOT EXISTS policyflow.batch_summary (
     total_premium DECIMAL(18,2)
 )
 STORED AS PARQUET
-LOCATION 's3://YOUR_BUCKET_NAME/gold/batch_summaries/';
+LOCATION 's3://dataquad-policyflow-2026/gold/batch_summaries/';
 CREATE EXTERNAL TABLE IF NOT EXISTS policyflow.error_summary (
     batch_id STRING,
     source_file STRING,
@@ -33,4 +33,4 @@ CREATE EXTERNAL TABLE IF NOT EXISTS policyflow.error_summary (
     error_count BIGINT
 )
 STORED AS PARQUET
-LOCATION 's3://YOUR_BUCKET_NAME/gold/error_summaries/';
+LOCATION 's3://dataquad-policyflow-2026/gold/error_summaries/';
