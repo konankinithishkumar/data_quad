@@ -1,0 +1,29 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "ReadRawDataAndMetadata",
+            "Effect": "Allow",
+            "Action": [
+                "s3:GetObject"
+            ],
+            "Resource": [
+                "arn:aws:s3:::dataquad-policyflow-2026/bronze/*",
+                "arn:aws:s3:::dataquad-policyflow-2026/config/*"
+            ]
+        },
+        {
+            "Sid": "WriteProcessedData",
+            "Effect": "Allow",
+            "Action": [
+                "s3:PutObject"
+            ],
+            "Resource": [
+                "arn:aws:s3:::dataquad-policyflow-2026/silver/*",
+                "arn:aws:s3:::dataquad-policyflow-2026/gold/*",
+                "arn:aws:s3:::dataquad-policyflow-2026/quarantine/*",
+                "arn:aws:s3:::dataquad-policyflow-2026/reports/*"
+            ]
+        }
+    ]
+}

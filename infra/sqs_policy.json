@@ -1,0 +1,22 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "AllowS3EventNotifications",
+            "Effect": "Allow",
+            "Principal": {
+                "Service": "s3.amazonaws.com"
+            },
+            "Action": "sqs:SendMessage",
+            "Resource": "arn:aws:sqs:ap-south-1:298791239373:policyflow-ingestion-queue",
+            "Condition": {
+                "ArnEquals": {
+                    "aws:SourceArn": "arn:aws:s3:::dataquad-policyflow-2026"
+                },
+                "StringEquals": {
+                    "aws:SourceAccount": "298791239373"
+                }
+            }
+        }
+    ]
+}
