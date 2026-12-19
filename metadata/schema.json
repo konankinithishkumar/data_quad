@@ -1,0 +1,37 @@
+{
+  "fields": {
+    "policy_id": {
+      "type": "string",
+      "required": true
+    },
+    "customer_id": {
+      "type": "string",
+      "required": false
+    },
+    "customer_name": {
+      "type": "string",
+      "required": true
+    },
+    "policy_type": {
+      "type": "string",
+      "required": true
+    },
+    "premium_amount": {
+      "type": "decimal",
+      "required": true
+    },
+    "policy_start_date": {
+      "type": "date",
+      "required": true
+    },
+    "city": {
+      "type": "string",
+      "required": false
+    },
+    "region": {
+      "type": "string",
+      "required": true,
+      "derived": true
+    }
+  }
+}
